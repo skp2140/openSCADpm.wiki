@@ -10,7 +10,8 @@ There are 3 supporting documents to explaining the project:
 
 Each can be selected from on the right. 
 
-Check out the [website](https://skp2140.github.io/openSCADpm/) too!
+__Check out the [website](https://skp2140.github.io/openSCADpm/) too!__ 
+__It has excellent search features!__
 
 
 
