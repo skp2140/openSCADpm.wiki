@@ -28,7 +28,7 @@ Given the popularity of GitHub as a platform hosting open-source (and closed-sou
 * Easy and reliable downloads.
 * Trusted source for downloads.
 
-Thus we felt rather the reinventing the wheel and bearing  the cost for a less reliable, less trustworthy hosting system openSCADpm would use Github for hosting. Briefly here are the ways openSCADpm uses GitHub:
+Thus we felt rather than reinventing the wheel and bearing  the cost for a less reliable, less trustworthy hosting system openSCADpm would use Github for hosting. Briefly here are the ways openSCADpm uses GitHub:
 
 * Packages are hosted on GitHub.
   * This is enforced by the CLI using a specialized git clone that only downloads from GitHub.
