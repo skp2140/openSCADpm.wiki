@@ -1,5 +1,5 @@
 ## OpenSCADpm Installation
-** This version of OpenSCADpm is only for Macs **
+** This version of OpenSCADpm works for any UNIX-based system **
 
 1. Install the lastest version of OpenSCADpm by visiting the website below and click the "DOWNLOAD OPENSCADPM" link.
 
@@ -75,3 +75,6 @@ help
 ```sh
 ospm install brennangw ospm_hello 0.4
 ```
+Naming Conventions
+
+The package names, username, and package cannot have hyphens in their names.
