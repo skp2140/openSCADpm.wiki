@@ -7,6 +7,8 @@ openSCADpm provides the functionality of NPM for Node.js or Gems for Ruby. While
 
 3. How openSCADpm interacts with the openSCAD library system.
 
+3. How openSCADpm packages work.
+
 # Interactions with GitHub
 
 Given the popularity of GitHub as a platform to host open-source (and closed-source) software we found a tight integration with the platform has _several advantages_:
@@ -59,4 +61,13 @@ Alternatively, as it is a bash script openSCADpm can be called in any way a bash
 
 openSCAD has a unique library system compared to other language as it has several system wide libraries that scripts can access. As such openSCAD install and removes packages from one of these system libraries so that all openSCAD scripts can be access the installed packages. The library chosen is the "installation" library as it is the library the GUI gives users easy access to and is thus the most user friendly. The details of the different libraries are not important to an openSCADpm user but more information on them can be found [here](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Libraries). 
 
-One of the benefits of using a central library is that library packages do not need to be duplicated. This is very important in a graphical language like openSCADpm as some of the packages may contain large image or object files, and thus by doing things this way storage can be conserved and less time wasted for duplicate large installations.
+One of the benefits of using a central library is that library packages do not need to be duplicated. This is very important in a graphical language like openSCADpm as some of the packages may contain large image or object files, and thus by doing things this way storage can be conserved and less time wasted for duplicate large installations. 
+
+This leads to the most novel feature of openSCADpm compared to other package mangers, having a flat library as opposed to a tree like one. The goal of this is to reduce redundant installations for the reasons identified above. This works well for openSCADpm because of the system wide library system and that openSCADpm identifies package directories with a unique file name for each version and author, preventing version clashes. As a side effect, this also provides the benefit of using multiple versions of a package at the same time. 
+
+# Packages
+
+Packages in openSCADpm are i  
+
+functions 
+modules
