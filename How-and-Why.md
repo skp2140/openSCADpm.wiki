@@ -1,13 +1,13 @@
 # Intro
 openSCADpm provides the functionality of NPM for Node.js or Gems for Ruby. While a tutorial exists for how to use openSCADpm this document serves to explain how openSCADpm provides that functionality. There are several parts to this:
 
-1. [How openSCADpm interacts with GitHub](#interactions-with-github)
+1. [How openSCADpm interacts with GitHub.](#interactions-with-github)
 
-2. How openSCADpm interacts wtih with the user.
+2. [How openSCADpm interacts wtih with the user.](#interaction-with-the-user-and-and-their-local-environment)
 
-3. How openSCADpm interacts with the openSCAD library system.
+3. [How openSCADpm interacts with the openSCAD library system.](#interactions-with-the-openscad-library-system)
 
-3. How openSCADpm packages work.
+4. [How openSCADpm packages work.](#packages)
 
 # Interactions with GitHub
 
