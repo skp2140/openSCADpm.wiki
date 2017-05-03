@@ -12,15 +12,15 @@ openSCADpm provides the functionality of NPM for Node.js or Gems for Ruby. While
 
 # Interactions with GitHub
 
-Given the popularity of GitHub as a platform to host open-source (and closed-source) software we found a tight integration with the platform has _several advantages_:
+Given the popularity of GitHub as a platform hosting open-source (and closed-source) software we found a tight integration with the platform has _several advantages_:
 
 * GitHub is easy to browse.
-  * It allows topical tags.
+  * Allows topical tags.
   * Open access to repositories.
 * GitHub is free. 
-  * Hosting funding is a non-issue.
+  * Hosting funding is not an issue.
   * More people can contribute this way.
-  * openSCADpm can continue to exist without continuos funding.
+  * openSCADpm can continue to exist without continuous funding.
 * GitHub has a built in system for making releases.
   * This provides a standardized method.
   * Releases can be easily browsed.
