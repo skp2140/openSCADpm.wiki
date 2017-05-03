@@ -77,4 +77,4 @@ ospm install brennangw ospm_hello 0.4
 ```
 ### Naming Conventions
 
-The package names, username, and package cannot have hyphens in their names.
+The package names, usernames, and versions cannot have hyphens in their names.
