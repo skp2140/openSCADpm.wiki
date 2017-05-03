@@ -74,4 +74,4 @@ Packages in openSCADpm are quite flexible and essentially consist of a directory
 
 2. A requirements file called "dependencies" that lists each requirement. The dependencies can be listed like so: "brennangw ospm_echo 0.1" with a dependency on each line. Note as the second package does not have any dependencies a "dependencies" is not required.
 
-Inside the the index.scad file functions, modules, and other language features can be defined as normal (though care should be take not to pollute the namespace hence prepending functions and modules with the package name is encouraged). openSCAD exports these features without special effort by the developer and can be imported as normal `include <package_name/index.scad>`.
+Inside the index.scad file, functions, modules, and other language features can be defined as normal (though care should be take not to pollute the namespace hence prepending functions and modules with the package name is encouraged). openSCAD exports these features without special effort by the developer and can be imported as normal `include <package_name/index.scad>`.
