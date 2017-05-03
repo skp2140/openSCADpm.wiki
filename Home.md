@@ -8,7 +8,7 @@ There are 3 supporting documents to explaining the project:
 2. How and why openSCADpm works.
 3. A user tutorial.
 
-Each can be selected from the right. 
+Each can be selected from on the right. 
 
 
 
