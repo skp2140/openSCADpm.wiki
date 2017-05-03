@@ -1,6 +1,4 @@
-# How openSCADpm works (and why it works the way it does).
-
-## Intro
+# Intro
 openSCADpm provides the functionality of NPM for Node.js or Gems for Ruby. While a tutorial exists for how to use openSCADpm this document serves to explain how openSCADpm provides that functionality. There are several parts to this:
 
 1. How openSCADpm interacts with GitHub
@@ -9,7 +7,7 @@ openSCADpm provides the functionality of NPM for Node.js or Gems for Ruby. While
 
 3. How openSCADpm interacts with the openSCAD library system.
 
-## Interactions with GitHub
+# Interactions with GitHub
 
 Given the popularity of GitHub as a platform to host open-source (and closed-source) software we found a tight integration with the platform has _several advantages_:
 
@@ -38,7 +36,7 @@ Thus we felt rather the reinventing the wheel and bearing  the cost for a less r
 * For the same reasons that openSCADpm packages are hosted on GitHub so is the actual tool 
 * Indeed given the free hosting features of GitHub the [website](https://skp2140.github.io/openSCADpm/) is also hosted by GitHub. 
 
-## Interaction with the user and and their local environment.
+# Interaction with the user and and their local environment.
 
 The CLI of openSCADpm is built in Bash 3. There were three main reasons for doing this:
 
@@ -57,4 +55,4 @@ This is done like any other executable and instructions can be found in the tuto
 
 Alternatively, as it is a bash script openSCADpm can be called in any way a bash script can be.
 
-## Interactions with the openSCAD library system.
+# Interactions with the openSCAD library system.
