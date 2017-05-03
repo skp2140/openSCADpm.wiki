@@ -4,7 +4,7 @@ openSCADpm provides the functionality of NPM for Node.js or Gems for Ruby. While
 
 1. [How openSCADpm interacts with GitHub.](#interactions-with-github)
 
-2. [How openSCADpm interacts with with the user.](#interaction-with-the-user-and-and-their-local-environment)
+2. [How openSCADpm interacts with the user.](#interaction-with-the-user-and-and-their-local-environment)
 
 3. [How openSCADpm interacts with the openSCAD library system.](#interactions-with-the-openscad-library-system)
 
