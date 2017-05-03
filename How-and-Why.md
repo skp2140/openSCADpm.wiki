@@ -56,3 +56,5 @@ This is done like any other executable and instructions can be found in the tuto
 Alternatively, as it is a bash script openSCADpm can be called in any way a bash script can be.
 
 # Interactions with the openSCAD library system.
+
+openSCAD has a unique library system compared to other language as it has several system wide libraries that scripts can access. As such openSCAD install and removes packages from one of these system libraries so that all openSCAD scripts can be access the installed packages. The library chosen is the "installation" library as it is the library the GUI gives users easy access to and is thus the most user friendly. The details of the different libraries are not important to an openSCADpm user but more information on them can be found [here](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Libraries). 
