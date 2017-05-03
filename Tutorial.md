@@ -75,6 +75,6 @@ help
 ```sh
 ospm install brennangw ospm_hello 0.4
 ```
-Naming Conventions
+### Naming Conventions
 
 The package names, username, and package cannot have hyphens in their names.
