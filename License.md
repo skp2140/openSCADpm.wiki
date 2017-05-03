@@ -1,1 +1,1 @@
-openSCAD is released under the [MIT license](https://opensource.org/licenses/MIT).
+openSCADpm is released under the [MIT license](https://opensource.org/licenses/MIT).
